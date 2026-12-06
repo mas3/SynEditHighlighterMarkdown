@@ -359,7 +359,7 @@ begin
   if Run > 0 then
     Exit(False);
 
-  Ret := RegexFencedCodeBlockEnd.Match(FLine);
+  Ret := RegexFencedCodeBlockEnd.Match(TrimRight(FLine));
   if Ret.Success then
   begin
     var
